@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="uk"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Бутон — квіти у Харкові</title>
+<meta name="description" content="Бутон: квіткова майстерня у Харкові. Букети від 650 грн, доставка за 2 години.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23ffd9e2'/%3E%3Ccircle cx='16' cy='14' r='7' fill='%23e8466f'/%3E%3Cpath d='M16 21v8' stroke='%232f6b3a' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;600;800&display=swap">
+<style>
+/* VOICE occasion: маленька квіткова майстерня, тепло й по-людськи
+   IDEA пакувальний папір і стрічка: рожевий крафт, букет у центрі, бирка з ціною
+   PICTURE великий намальований букет у крафтовому папері з биркою «від 650 грн»
+   COLOUR рожевий папір #ffd9e2, бордо #3d0f22, листяний зелений #2f6b3a, малиновий акцент #e8466f
+   TYPE Prata + Manrope
+   LAYOUT ноутбук: заголовок і кнопки ліворуч, букет праворуч на всю висоту; телефон: заголовок, букет, кнопки, липка панель дзвінка */
+:root{color-scheme:light;--pk:#ffd9e2;--pk2:#ffc2d1;--bd:#3d0f22;--lf:#2f6b3a;--ac:#e8466f;--wh:#fff8f9;--fd:Prata,Georgia,serif;--fb:Manrope,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--wh);color:var(--bd);font:400 17px/1.6 var(--fb);overflow-x:clip;padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+h1,h2,h3{font-family:var(--fd);font-weight:400;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+.band{padding:clamp(56px,7vw,100px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:800 16px var(--fb);text-decoration:none;border:2px solid var(--bd);background:var(--bd);color:#fff;cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.o{background:transparent;color:var(--bd)}
+.btn svg{width:20px;height:20px}
+header{position:sticky;top:0;z-index:20;background:#fff8f9e8;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:12px max(5vw,16px);padding-top:calc(12px + env(safe-area-inset-top,0px));border-bottom:1px solid #3d0f2214}
+header .wrap{display:flex;align-items:center;gap:24px}
+.lg{font:26px var(--fd);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+.lg i{width:12px;height:12px;border-radius:50%;background:var(--ac);box-shadow:8px -6px 0 -2px var(--lf)}
+header nav{display:flex;gap:22px;font-weight:600;font-size:15px}
+header nav a{text-decoration:none}
+header nav a:hover{color:var(--ac)}
+header .btn{min-height:44px;padding:0 18px;font-size:15px}
+.hero{background:var(--pk);padding-top:clamp(30px,4vw,60px);padding-bottom:0;overflow:hidden}
+.hg{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:end}
+.hero .txt{padding-bottom:clamp(40px,6vw,90px)}
+.hero p.s{font-weight:600;color:var(--ac);margin-bottom:14px}
+h1{font-size:clamp(44px,6.4vw,92px)}
+.lead{max-width:40ch;font-size:19px;margin:22px 0 30px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;font-weight:600;font-size:15px}
+.facts span{display:flex;align-items:center;gap:8px}
+.facts span::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--lf)}
+.pic{position:relative;height:clamp(380px,46vw,620px)}
+.pic svg{position:absolute;inset:0;width:100%;height:100%}
+.tag{position:absolute;right:8%;top:16%;background:#fff;border-radius:14px;padding:12px 18px;box-shadow:0 14px 30px #3d0f2226;transform:rotate(7deg);text-align:center}
+.tag small{display:block;font-size:13px;font-weight:600;opacity:.7}
+.tag b{font:30px var(--fd);white-space:nowrap}
+h2{font-size:clamp(36px,4.6vw,60px);margin-bottom:12px}
+.sub{max-width:56ch;opacity:.8;margin-bottom:40px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{background:#fff;border-radius:26px;overflow:hidden;border:1px solid #3d0f2214;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 50px -20px #3d0f2240}
+.card .im{aspect-ratio:4/3;background:var(--c)}
+.card .im svg{width:100%;height:100%;display:block}
+.card .bd{padding:22px 24px 24px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:28px}
+.card p{font-size:15px;opacity:.75;flex:1}
+.card .row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px}
+.card .pr{font:26px var(--fd);white-space:nowrap}
+.card .btn{min-height:44px;padding:0 18px;font-size:14px}
+.how{background:var(--bd);color:#fff}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;list-style:none;padding:0;margin-top:40px}
+.steps li{border-top:2px solid #ffffff33;padding-top:22px}
+.steps b{display:block;font:44px var(--fd);color:var(--pk2);line-height:1}
+.steps h3{font-size:26px;margin:12px 0 8px}
+.steps p{opacity:.75;font-size:16px}
+.rv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.rv figure{background:var(--pk);border-radius:26px;padding:28px;display:flex;flex-direction:column;gap:16px}
+.rv blockquote{font:21px/1.4 var(--fd)}
+.rv figcaption{font-weight:600;font-size:15px;margin-top:auto}
+.rv figcaption small{display:block;font-weight:400;opacity:.7}
+.ct{background:var(--pk2)}
+.cg{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(30px,5vw,70px);align-items:start}
+.list{display:grid;gap:12px;margin-top:30px}
+.list div{background:#fff;border-radius:18px;padding:16px 20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.list span{opacity:.7;font-size:15px}
+.list b{font-weight:800}
+.map{border-radius:26px;overflow:hidden;background:#fff;aspect-ratio:1/1;position:relative}
+.map svg{width:100%;height:100%;display:block}
+footer{background:var(--bd);color:#f3d7de;font-size:14px;padding:28px max(5vw,16px) calc(90px + env(safe-area-inset-bottom,0px))}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:#fff8f9f2;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid #3d0f2220}
+.bar .btn{flex:1;justify-content:center;padding:0 10px}
+.toast{position:fixed;left:50%;bottom:90px;translate:-50% 20px;background:var(--bd);color:#fff;padding:14px 20px;border-radius:14px;font-weight:600;font-size:15px;opacity:0;pointer-events:none;transition:opacity .3s,translate .3s;z-index:40;max-width:calc(100vw - 32px);text-align:center}
+.toast.on{opacity:1;translate:-50% 0}
+.sway{transform-origin:50% 100%;animation:sw 6s ease-in-out infinite}
+@keyframes sw{50%{transform:rotate(1.6deg)}}
+@media(max-width:900px){header nav{display:none}.hg,.cg{grid-template-columns:1fr}.hero .txt{padding-bottom:0}.pic{height:clamp(320px,80vw,460px)}.cards,.rv{grid-template-columns:repeat(2,minmax(0,1fr))}.bar{display:flex}}
+@media(max-width:600px){.cards,.rv,.steps{grid-template-columns:1fr}header .btn{display:none}.tag b{font-size:24px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="lg" href="#top"><i aria-hidden="true"></i>Бутон</a>
+<nav aria-label="Розділи"><a href="#bouquets">Букети</a><a href="#how">Як замовити</a><a href="#reviews">Відгуки</a><a href="#contact">Контакти</a></nav>
+<button class="btn" data-a="tg"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 4.2 2.9 11.4c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.6z"/></svg>Замовити</button>
+</div></header>
+
+<main id="top">
+<section class="band hero" aria-labelledby="h1"><div class="wrap hg">
+<div class="txt">
+<p class="s">Квіткова майстерня · Харків, Сумська 48</p>
+<h1 id="h1">Букети, які дарують із радістю</h1>
+<p class="lead">Збираємо букети зі свіжих сезонних квітів щоранку. Привеземо по Харкову за 2 години або підготуємо до самовивозу.</p>
+<div class="ctas"><a class="btn" href="#bouquets">Обрати букет</a><button class="btn o" data-a="call"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Подзвонити</button></div>
+<div class="facts"><span>Щодня 8:00–21:00</span><span>Доставка за 2 години</span><span>Листівка в подарунок</span></div>
+</div>
+<div class="pic"><svg id="bq" viewBox="0 0 600 640" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Букет півоній і троянд у рожевому крафтовому папері"></svg><div class="tag"><small>букет «Ранок»</small><b>від 650 грн</b></div></div>
+</div></section>
+
+<section class="band" id="bouquets" aria-labelledby="h-b"><div class="wrap">
+<h2 id="h-b">Букети на цей тиждень</h2>
+<p class="sub">Склад може трохи змінюватися залежно від того, що приїхало зранку. Колір і настрій збережемо.</p>
+<div class="cards" id="cards"></div>
+</div></section>
+
+<section class="band how" id="how" aria-labelledby="h-h"><div class="wrap">
+<h2 id="h-h">Як замовити</h2>
+<ol class="steps">
+<li><b>1</b><h3>Напишіть або подзвоніть</h3><p>Назвіть букет, дату й адресу. Можна просто описати людину й привід, ми підкажемо.</p></li>
+<li><b>2</b><h3>Погодимо фото</h3><p>Перед відправкою надішлемо фото готового букета в Telegram чи Viber.</p></li>
+<li><b>3</b><h3>Доставимо</h3><p>По Харкову за 2 години, 150 грн. Від 1500 грн доставка безкоштовна.</p></li>
+</ol>
+</div></section>
+
+<section class="band" id="reviews" aria-labelledby="h-r"><div class="wrap">
+<h2 id="h-r">Що кажуть клієнти</h2>
+<p class="sub">Відгуки з нашого Instagram та Google.</p>
+<div class="rv">
+<figure><blockquote>Замовила мамі на день народження з Польщі. Надіслали фото до доставки, мама плакала від радості.</blockquote><figcaption>Олена<small>букет «Ніжність»</small></figcaption></figure>
+<figure><blockquote>Беру тут квіти вже рік. Стоять по 10 днів, і жодного разу не було зів’ялих.</blockquote><figcaption>Андрій<small>постійний клієнт</small></figcaption></figure>
+<figure><blockquote>Попросили «щось яскраве для колеги», отримали саме те. Привезли за годину.</blockquote><figcaption>Ірина<small>букет «Літо»</small></figcaption></figure>
+</div>
+</div></section>
+
+<section class="band ct" id="contact" aria-labelledby="h-c"><div class="wrap cg">
+<div>
+<h2 id="h-c">Приходьте або пишіть</h2>
+<p class="sub" style="margin-bottom:0">Найшвидше відповідаємо в Telegram. Дзвоніть, якщо букет потрібен сьогодні.</p>
+<div class="list">
+<div><span>Адреса</span><b>Харків, вул. Сумська, 48</b></div>
+<div><span>Графік</span><b>щодня 8:00–21:00</b></div>
+<div><span>Телефон</span><b>+380 57 000 00 00</b></div>
+<div><span>Telegram</span><b>@buton_kharkiv</b></div>
+</div>
+<div class="ctas" style="margin-top:26px"><button class="btn" data-a="tg">Написати в Telegram</button><button class="btn o" data-a="call">Подзвонити</button></div>
+</div>
+<div class="map" aria-label="Схема: майстерня на Сумській біля саду Шевченка"><svg viewBox="0 0 400 400" aria-hidden="true">
+<rect width="400" height="400" fill="#fff"/>
+<rect x="210" y="40" width="160" height="150" rx="18" fill="#cfe8d2"/>
+<g fill="none" stroke="#f3dfe4" stroke-width="22" stroke-linecap="round"><path d="M-10 250 L410 230"/><path d="M120 -10 L150 410"/><path d="M290 220 L320 410"/></g>
+<path d="M60 -10 L190 410" stroke="#ffc2d1" stroke-width="30"/>
+<text x="250" y="122" font-family="Manrope,sans-serif" font-size="15" font-weight="600" fill="#2f6b3a">Сад Шевченка</text>
+<text x="150" y="90" transform="rotate(72 150 90)" font-family="Manrope,sans-serif" font-size="15" font-weight="800" fill="#3d0f22">вул. Сумська</text>
+<circle cx="132" cy="236" r="40" fill="#e8466f22"/><circle cx="132" cy="236" r="16" fill="#e8466f" stroke="#fff" stroke-width="5"/>
+<rect x="160" y="270" width="150" height="44" rx="12" fill="#3d0f22"/><text x="235" y="298" text-anchor="middle" font-family="Manrope,sans-serif" font-size="15" font-weight="800" fill="#fff">Бутон, 48</text>
+</svg></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Бутон, квіткова майстерня</span><span>Демо-сайт Arhell Studio: бізнес вигаданий</span></div></footer>
+<div class="bar"><button class="btn o" data-a="call">Подзвонити</button><button class="btn" data-a="tg">Telegram</button></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const B=[
+{n:"Ранок",d:"Кремові троянди, евкаліпт і маленькі гвоздики.",p:650,c:"#fde7d6",f:["#fff3e6","#ffd2b3","#ffe7c2"]},
+{n:"Ніжність",d:"Рожеві півонії з гілочками мімози і зеленню.",p:1100,c:"#ffe1e8",f:["#ff9db5","#ffc2d1","#ffe0e8"]},
+{n:"Літо",d:"Соняшники, ромашки й синій дельфініум.",p:850,c:"#fff1c9",f:["#ffcc33","#ffffff","#6d8dff"]},
+{n:"Бордо",d:"Темні троянди й піонові тюльпани для вечора.",p:1400,c:"#f4d3db",f:["#8f1d3c","#c23a5e","#5a0f26"]},
+{n:"Коробка",d:"Квіти в капелюшній коробці, стоять без вази.",p:1250,c:"#e5ecdf",f:["#e8466f","#ffc2d1","#ffffff"]},
+{n:"Мінімум",d:"Три тюльпани в крафті. Щоб просто сказати «дякую».",p:350,c:"#f2e9f7",f:["#e8466f","#ff9db5","#ffc2d1"]}];
+const $=s=>document.querySelector(s);
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+/* one flower: layered petals */
+const fl=(x,y,r,c,c2)=>{let s="";for(let k=0;k<7;k++){const a=k/7*Math.PI*2;s+=`<ellipse cx="${(x+Math.cos(a)*r*.55).toFixed(1)}" cy="${(y+Math.sin(a)*r*.55).toFixed(1)}" rx="${(r*.62).toFixed(1)}" ry="${(r*.48).toFixed(1)}" transform="rotate(${(a*57.3).toFixed(0)} ${(x+Math.cos(a)*r*.55).toFixed(1)} ${(y+Math.sin(a)*r*.55).toFixed(1)})" fill="${c}"/>`}
+for(let k=0;k<5;k++){const a=k/5*Math.PI*2+.4;s+=`<ellipse cx="${(x+Math.cos(a)*r*.25).toFixed(1)}" cy="${(y+Math.sin(a)*r*.25).toFixed(1)}" rx="${(r*.36).toFixed(1)}" ry="${(r*.28).toFixed(1)}" fill="${c2}" opacity=".9"/>`}
+return s+`<circle cx="${x}" cy="${y}" r="${(r*.16).toFixed(1)}" fill="#3d0f2233"/>`};
+const leaf=(x,y,l,a,c)=>`<path d="M0 0 Q${l*.5} ${-l*.28} ${l} 0 Q${l*.5} ${l*.28} 0 0Z" fill="${c}" transform="translate(${x} ${y}) rotate(${a})"/>`;
+/* hero bouquet */
+{let s=`<defs><linearGradient id="pp" x1="0" x2="1"><stop offset="0" stop-color="#f6b3c4"/><stop offset=".5" stop-color="#ffd0dc"/><stop offset="1" stop-color="#eaa0b4"/></linearGradient></defs>`;
+s+=`<ellipse cx="300" cy="630" rx="200" ry="14" fill="#3d0f221f"/>`;
+s+=`<g class="sway">`;
+for(let i=0;i<9;i++){const x=300+(rnd()-.5)*60;s+=`<path d="M${x} 640 Q${300+(rnd()-.5)*40} 420 ${170+i*32} ${220+rnd()*60}" stroke="#2f6b3a" stroke-width="5" fill="none"/>`}
+for(let i=0;i<14;i++)s+=leaf(120+rnd()*360,150+rnd()*210,60+rnd()*40,rnd()*360,i%2?"#2f6b3a":"#4f8a55");
+const cols=[["#e8466f","#ff8fab"],["#ff9db5","#ffd0dc"],["#ffffff","#ffe4ec"],["#8f1d3c","#c23a5e"],["#ffc2d1","#fff"]];
+const pts=[[300,170,66],[200,215,56],[400,210,58],[255,300,62],[355,295,60],[150,310,44],[450,305,46],[300,240,40],[220,140,36],[385,130,38]];
+pts.forEach((p,i)=>{const c=cols[i%cols.length];s+=fl(p[0],p[1],p[2],c[0],c[1])});
+for(let i=0;i<22;i++)s+=`<circle cx="${(140+rnd()*320).toFixed(0)}" cy="${(110+rnd()*250).toFixed(0)}" r="${(4+rnd()*5).toFixed(1)}" fill="${i%2?'#fff':'#ffe58a'}"/>`;
+s+=`</g>`;
+/* wrapping paper */
+s+=`<path d="M120 330 L300 640 L480 330 L420 360 L300 300 L180 360Z" fill="url(#pp)"/>`;
+s+=`<path d="M180 360 L300 300 L300 640Z" fill="#e693aa"/>`;
+s+=`<path d="M120 330 L180 360 L300 640Z" fill="#f8c4d1"/>`;
+s+=`<path d="M255 520 Q300 500 345 520 L340 548 Q300 530 260 548Z" fill="#e8466f"/><path d="M300 528 L262 600 M300 528 L340 604" stroke="#e8466f" stroke-width="9" stroke-linecap="round"/>`;
+$("#bq").innerHTML=s}
+/* catalogue */
+$("#cards").innerHTML=B.map((b,i)=>{seed=31+i*97;let s="";
+for(let k=0;k<6;k++)s+=leaf(70+rnd()*260,90+rnd()*120,40+rnd()*30,rnd()*360,"#4f8a55");
+for(let k=0;k<5;k++)s+=fl(110+k*45+(rnd()-.5)*20,110+(k%2?30:-10)+rnd()*30,30+rnd()*12,b.f[k%3],b.f[(k+1)%3]);
+s+=`<path d="M120 190 L200 300 L280 190 L200 215Z" fill="#3d0f2214"/>`;
+return `<article class="card" style="--c:${b.c}"><div class="im"><svg viewBox="0 0 400 300" aria-hidden="true">${s}</svg></div><div class="bd"><h3>${b.n}</h3><p>${b.d}</p><div class="row"><span class="pr">${b.p} грн</span><button class="btn" data-a="tg" data-b="${b.n}">Замовити</button></div></div></article>`}).join("");
+/* demo actions */
+const t=$("#toast");let tm;
+document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;
+t.textContent=b.dataset.a==="call"?"Це демо: тут відкриється дзвінок на +380 57 000 00 00":`Це демо: тут відкриється Telegram${b.dataset.b?` із замовленням «${b.dataset.b}»`:""}`;
+t.classList.add("on");clearTimeout(tm);tm=setTimeout(()=>t.classList.remove("on"),3200)});
+}
+</script>
+<script>if(window.top===window){var a=document.createElement("a");a.id="ah-back";a.href="index.html";a.textContent="← Arhell Studio";a.style.cssText="position:fixed;left:12px;bottom:calc("+(innerWidth<=900?84:12)+"px + env(safe-area-inset-bottom,0px));z-index:9999;background:#0f0f10;color:#fff;font:600 14px/1 system-ui,sans-serif;padding:12px 16px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px #0005";document.body.appendChild(a)}</script>
+</body></html>

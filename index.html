@@ -5,7 +5,7 @@
 <title>Arhell Studio</title>
 <meta name="description" content="Arhell Studio: сайти-візитки для бізнесу. Живі демо-роботи, прайс у доларах, калькулятор вартості, контакти.">
 <meta property="og:title" content="Arhell Studio — сайти, які продають">
-<meta property="og:description" content="Живі демо, прозорі ціни, запуск за 2–14 днів.">
+<meta property="og:description" content="Живі демо, прозорі ціни, запуск за 3–14 днів, сайт від $100.">
 <meta name="theme-color" content="#ff3b1a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff3b1a'/%3E%3Cpath d='M9 24l7-16 7 16M11.8 18h8.4' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -72,7 +72,7 @@ header .btn{min-height:44px;padding:0 20px;font-size:15px}
 .bar u:nth-child(1){background:#ff5f57}.bar u:nth-child(2){background:#febc2e}.bar u:nth-child(3){background:#28c840}
 .bar em{font-style:normal;margin-left:10px;padding:3px 12px;border-radius:7px;background:#ffffff12;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .stage{perspective:2000px;margin:clamp(40px,6vw,80px) calc(-1*max(5vw,16px)) 0;height:clamp(300px,36vw,560px);position:relative}
-.deck{position:absolute;left:50%;top:0;width:min(1500px,118vw);display:grid;grid-template-columns:repeat(4,1fr);gap:2.2vw;transform:translateX(-50%) rotateX(var(--rx,38deg)) rotateZ(var(--rz,-9deg));transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.deck{position:absolute;left:50%;top:0;width:min(1500px,118vw);display:grid;grid-template-columns:repeat(5,1fr);gap:2vw;transform:translateX(-50%) rotateX(var(--rx,38deg)) rotateZ(var(--rz,-9deg));transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
 .deck .brw{cursor:pointer;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s;box-shadow:0 40px 60px -20px #0009;border:0;padding:0;text-align:left;font:inherit;color:inherit}
 .deck .brw:nth-child(odd){transform:translateY(8%)}
 .deck .brw:hover,.deck .brw:focus-visible{transform:translateZ(60px) translateY(-6%);box-shadow:0 70px 90px -20px #000b}
@@ -210,7 +210,7 @@ footer{padding-top:clamp(50px,7vw,100px)}
 @media(min-width:1001px){.works{gap:40px}.work{position:sticky;top:calc(92px + var(--k)*20px);background:#17171a;border:1px solid #ffffff14;border-radius:34px;padding:clamp(28px,3vw,44px);box-shadow:0 -24px 60px #000a}.note{margin-top:60px}}
 /* responsive */
 @media(max-width:1000px){header nav{display:none}.work,.work:nth-child(even){grid-template-columns:1fr}.work:nth-child(even) .shot{order:0}.calc{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:40px}}
-@media(max-width:760px){.hrow{grid-template-columns:1fr;gap:28px}.tiers{grid-template-columns:1fr}.tier+.tier{border-left:0;border-top:2px solid var(--ink)}.two,.cl{grid-template-columns:1fr}.tagx{display:none}.stage{height:clamp(240px,62vw,360px)}.deck{width:200vw;--rx:42deg;--rz:-12deg;gap:4vw}.modes .vb span{display:none}}
+@media(max-width:760px){.hrow{grid-template-columns:1fr;gap:28px}.tiers{grid-template-columns:1fr}.tier+.tier{border-left:0;border-top:2px solid var(--ink)}.two,.cl{grid-template-columns:1fr}.tagx{display:none}.stage{height:clamp(240px,62vw,360px)}.deck{width:250vw;--rx:42deg;--rz:-12deg;gap:4vw}.modes .vb span{display:none}}
 @media(max-width:520px){.steps{grid-template-columns:1fr}.kp b{font-size:28px}.kp span{font-size:13px}.vt h3 small{display:none}.vs[data-m=ph] iframe{outline:0;border-radius:14px}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -233,18 +233,18 @@ footer{padding-top:clamp(50px,7vw,100px)}
 <p class="lead">Роблю сайти для бізнесу: від одного екрана до сайту із записом, кошиком і калькулятором. Дизайн з нуля під вас, без шаблонів. Нижче живі демо, не картинки: натисніть будь-яке.</p>
 <div class="ctas"><a class="btn" href="#works">Дивитись роботи</a><a class="btn o" href="#calc">Порахувати вартість</a></div>
 </div>
-<div class="kp"><div><b>2–14</b><span>днів до запуску</span></div><div><b>50%</b><span>передоплата, решта після здачі</span></div><div><b>2</b><span>раунди правок у ціні</span></div></div>
+<div class="kp"><div><b>3–14</b><span>днів до запуску</span></div><div><b>50%</b><span>передоплата, решта після здачі</span></div><div><b>2</b><span>раунди правок у ціні</span></div></div>
 </div>
 </div>
 <div class="stage" id="stage"><div class="deck" id="deck"></div></div>
 </section>
 
-<div class="xb" aria-hidden="true"><div class="tick t2"><span>Дизайн з нуля<b>✦</b>Адаптив під телефон<b>✦</b>Заявки в Telegram<b>✦</b>SEO<b>✦</b>Запуск за 2–14 днів<b>✦</b>Дизайн з нуля<b>✦</b>Адаптив під телефон<b>✦</b>Заявки в Telegram<b>✦</b>SEO<b>✦</b>Запуск за 2–14 днів<b>✦</b>Дизайн з нуля<b>✦</b>Адаптив під телефон<b>✦</b>Заявки в Telegram<b>✦</b>SEO<b>✦</b>Запуск за 2–14 днів<b>✦</b>Дизайн з нуля<b>✦</b>Адаптив під телефон<b>✦</b>Заявки в Telegram<b>✦</b>SEO<b>✦</b>Запуск за 2–14 днів<b>✦</b></span></div><div class="tick t1"><span>Кав’ярні<b>✦</b>Барбершопи<b>✦</b>Студії йоги<b>✦</b>Ремонт<b>✦</b>Салони краси<b>✦</b>Автосервіси<b>✦</b>Фотографи<b>✦</b>Стоматології<b>✦</b>Кав’ярні<b>✦</b>Барбершопи<b>✦</b>Студії йоги<b>✦</b>Ремонт<b>✦</b>Салони краси<b>✦</b>Автосервіси<b>✦</b>Фотографи<b>✦</b>Стоматології<b>✦</b></span></div></div>
+<div class="xb" aria-hidden="true"><div class="tick t2"><span>Дизайн з нуля<b>✦</b>Адаптив під телефон<b>✦</b>Заявки в Telegram<b>✦</b>SEO<b>✦</b>Запуск за 3–14 днів<b>✦</b>Дизайн з нуля<b>✦</b>Адаптив під телефон<b>✦</b>Заявки в Telegram<b>✦</b>SEO<b>✦</b>Запуск за 3–14 днів<b>✦</b>Дизайн з нуля<b>✦</b>Адаптив під телефон<b>✦</b>Заявки в Telegram<b>✦</b>SEO<b>✦</b>Запуск за 3–14 днів<b>✦</b>Дизайн з нуля<b>✦</b>Адаптив під телефон<b>✦</b>Заявки в Telegram<b>✦</b>SEO<b>✦</b>Запуск за 3–14 днів<b>✦</b></span></div><div class="tick t1"><span>Кав’ярні<b>✦</b>Барбершопи<b>✦</b>Студії йоги<b>✦</b>Ремонт<b>✦</b>Салони краси<b>✦</b>Автосервіси<b>✦</b>Фотографи<b>✦</b>Стоматології<b>✦</b>Кав’ярні<b>✦</b>Барбершопи<b>✦</b>Студії йоги<b>✦</b>Ремонт<b>✦</b>Салони краси<b>✦</b>Автосервіси<b>✦</b>Фотографи<b>✦</b>Стоматології<b>✦</b></span></div></div>
 
 <section class="band dark" id="works" aria-labelledby="h-w"><div class="wrap">
 <span class="kick">Роботи</span>
-<h2 id="h-w">Чотири бізнеси. Чотири різні характери</h2>
-<p class="sub">Це демо-сайти на вигаданих бізнесах, по 4 сторінки кожен. Вони працюють просто тут: відкрийте, погортайте, перевірте на телефоні. Для вашого бізнесу дизайн узгоджуємо разом, за вашими референсами або побажаннями.</p>
+<h2 id="h-w">П’ять бізнесів. Від $100 до $350</h2>
+<p class="sub">Це демо-сайти на вигаданих бізнесах: від односторінкової візитки за $100 до сайтів на 4 сторінки із записом, кошиком і калькулятором. Вони працюють просто тут: відкрийте, погортайте, перевірте на телефоні. Для вашого бізнесу дизайн узгоджуємо разом.</p>
 <div class="works" id="works-list"></div>
 <p class="note">Ціни під демо орієнтовні й залежать від обсягу тексту, фото та функцій. Точну вартість називаю після короткого брифу.</p>
 </div></section>
@@ -255,7 +255,7 @@ footer{padding-top:clamp(50px,7vw,100px)}
 <p class="sub">У кожен пакет входять адаптив під телефон, форма заявки в Telegram, базове SEO, 2 раунди правок та інструкція, як самостійно змінити тексти й ціни.</p>
 <div class="tiers">
 <div class="tier"><span class="nm">Старт</span><h3>Візитка</h3><div class="pp"><small>$</small>100</div>
-<ul><li>1 сторінка (лендинг)</li><li>дизайн за вашими референсами</li><li>контакти, послуги, відгуки</li><li>кнопки «Подзвонити» й Telegram</li></ul><div class="tg">Термін: 3–5 робочих днів</div></div>
+<ul><li>1 сторінка (лендинг)</li><li>дизайн за вашими референсами</li><li>контакти, послуги, відгуки</li><li>кнопки «Подзвонити» й Telegram</li></ul><button class="btn o" data-i="0" style="align-self:flex-start">Приклад за $100</button><div class="tg">Термін: 3–5 робочих днів</div></div>
 <div class="tier hot"><span class="nm">Оптимум <em>Найпопулярніший</em></span><h3>Сайт на кілька сторінок</h3><div class="pp"><small>$</small>210</div>
 <ul><li>до 4 сторінок</li><li>анімації й інтерактивні блоки</li><li>галерея, прайс, команда</li><li>карта, відгуки, питання й відповіді</li></ul><div class="tg">Термін: 7–10 робочих днів</div></div>
 <div class="tier"><span class="nm">Максимум</span><h3>Сайт із функціоналом</h3><div class="pp"><small>$</small>330</div>
@@ -281,11 +281,6 @@ footer{padding-top:clamp(50px,7vw,100px)}
 <input type="radio" name="gp" id="gp4" value="4"><label for="gp4">+4</label>
 <input type="radio" name="gp" id="gp5" value="5"><label for="gp5">+5</label>
 </div></div>
-<div class="grp"><b>Терміни</b><div class="seg">
-<input type="radio" name="rs" id="rs0" value="0" checked><label for="rs0">Стандарт<small>без націнки</small></label>
-<input type="radio" name="rs" id="rs1" value="1"><label for="rs1">Швидко<small>+30%</small></label>
-<input type="radio" name="rs" id="rs2" value="2"><label for="rs2">Терміново<small>+60%</small></label>
-</div></div>
 </form>
 <div class="res" aria-live="polite">
 <div><b style="font-weight:600;font-size:15px">Орієнтовна вартість</b><div class="big" id="sum">$210</div></div>
@@ -306,10 +301,7 @@ footer{padding-top:clamp(50px,7vw,100px)}
 <tr><td>Допомога з доменом і хостингом<small>вибір, реєстрація, підключення; домен і хостинг оплачує клієнт</small></td><td class="nw">+$15</td></tr>
 <tr><td>Правки понад 2 раунди</td><td class="nw">$7/год</td></tr>
 </table></div></div>
-<div><h3>Терміни й оплата</h3><div style="overflow-x:auto"><table class="tb">
-<tr><td>Стандарт<small>за графіком пакета</small></td><td>без націнки</td></tr>
-<tr><td>Швидко<small>запуск за 4–6 днів, пріоритет у черзі</small></td><td class="nw">+30%</td></tr>
-<tr><td>Терміново<small>запуск за 2–3 дні, працюю в першу чергу</small></td><td class="nw">+60%</td></tr>
+<div><h3>Оплата</h3><div style="overflow-x:auto"><table class="tb">
 <tr><td>Передоплата перед стартом</td><td class="nw">50%</td></tr>
 <tr><td>Після здачі та вашого «ок»</td><td class="nw">50%</td></tr>
 <tr><td>Домен і хостинг<small>оплачує клієнт напряму провайдеру</small></td><td>за рахунком провайдера</td></tr>
@@ -360,9 +352,10 @@ footer{padding-top:clamp(50px,7vw,100px)}
 <script>
 {
 const D=[
+{id:"buton",f:"buton.html",n:"Бутон",k:"Квіткова майстерня · Харків",c:"#ff7aa2",p:100,t:"Одна сторінка, яка робить усе потрібне: показує букети з цінами, пояснює доставку й веде до дзвінка чи Telegram.",l:["каталог букетів із цінами","відгуки, доставка, контакти","кнопки «Подзвонити» й Telegram завжди під рукою"]},
+{id:"vydykh",f:"vydykh.html",n:"Видих",k:"Студія йоги · Одеса",c:"#c3a8f5",p:220,t:"М’який, повітряний стиль із градієнтами та «дихаючим» елементом.",l:["розклад по днях","запис на заняття прямо з розкладу","сторінки практик і викладачів"]},
 {id:"zerno",f:"zerno.html",n:"Зерно",k:"Кав’ярня-обсмажка · Львів",c:"#ffe94d",p:280,t:"Яскравий, сміливий стиль: товсті рамки, кольорові сторінки, характер як у гарної кави.",l:["меню з вкладками й кошиком","замовлення в Telegram одним тапом","історія бренду й бронь столика"]},
 {id:"stal",f:"stal.html",n:"Сталь",k:"Барбершоп · Дніпро",c:"#d4a94f",p:300,t:"Темний стриманий стиль із латунним акцентом і бічним меню.",l:["запис: майстер, час, послуга","прайс і сторінка майстрів","сертифікати й відгуки"]},
-{id:"vydykh",f:"vydykh.html",n:"Видих",k:"Студія йоги · Одеса",c:"#c3a8f5",p:220,t:"М’який, повітряний стиль із градієнтами та «дихаючим» елементом.",l:["розклад по днях","запис на заняття прямо з розкладу","сторінки практик і викладачів"]},
 {id:"lad",f:"lad.html",n:"Лад",k:"Ремонт квартир · Київ",c:"#4d8bff",p:350,t:"Стиль інженерного креслення: сітка, розмірні лінії, чіткі цифри.",l:["калькулятор вартості ремонту","проєкти «до і після»","етапи робіт і поширені питання"]}];
 const $=s=>document.querySelector(s);
 const frame=(d,lazy)=>`<div class="bar"><u></u><u></u><u></u><em>${d.n.toLowerCase()} · демо</em></div><div class="live"><iframe src="${d.f}" title="${d.n}: живе демо" tabindex="-1" aria-hidden="true" ${lazy?'loading="lazy"':''}></iframe></div>`;
@@ -385,11 +378,11 @@ $("#vw-x").onclick=close;$("#vw-prev").onclick=()=>show(cur-1);$("#vw-next").onc
 document.querySelectorAll(".modes .vb").forEach(b=>b.onclick=()=>{vs.dataset.m=b.dataset.m;document.querySelectorAll(".modes .vb").forEach(x=>x.classList.toggle("on",x===b))});
 const hi=D.findIndex(d=>"#"+d.id===location.hash);if(hi>-1)open(hi);
 /* calculator */
-const P={1:{b:100,pg:1,t:"3–5 днів"},2:{b:210,pg:4,t:"7–10 днів"},3:{b:330,pg:4,t:"10–14 днів"}},R=[1,1.3,1.6],RT=[null,"4–6 днів","2–3 дні"],RN=["Стандарт","Швидко","Терміново"],PN={1:"Візитка",2:"Сайт на кілька сторінок",3:"Сайт із функціоналом"};
+const P={1:{b:100,pg:1,t:"3–5 днів"},2:{b:210,pg:4,t:"7–10 днів"},3:{b:330,pg:4,t:"10–14 днів"}},PN={1:"Візитка",2:"Сайт на кілька сторінок",3:"Сайт із функціоналом"};
 let shown=210,raf;const tween=to=>{cancelAnimationFrame(raf);const from=shown,t0=performance.now(),el=$("#sum");const step=n=>{const k=Math.min(1,(n-t0)/450),e=1-(1-k)**3;shown=Math.round(from+(to-from)*e);el.textContent="$"+shown;if(k<1)raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)};
-const calc=()=>{const f=new FormData($("#cf")),pk=f.get("pk"),g=+f.get("gp"),r=+f.get("rs"),p=P[pk];const s=Math.round((p.b+25*g)*R[r]/5)*5;
-tween(s);$("#pg").textContent=p.pg+g;$("#tm").textContent=RT[r]||p.t;$("#pre").textContent="$"+Math.round(s/2);
-$("#calc-go").href="https://t.me/arhell22?text="+encodeURIComponent(`Привіт! Цікавить ${PN[pk]}, сторінок: ${p.pg+g}, термін: ${RN[r]}. Калькулятор показав $${s}.`)};
+const calc=()=>{const f=new FormData($("#cf")),pk=f.get("pk"),g=+f.get("gp"),p=P[pk];const s=p.b+25*g;
+tween(s);$("#pg").textContent=p.pg+g;$("#tm").textContent=p.t;$("#pre").textContent="$"+Math.round(s/2);
+$("#calc-go").href="https://t.me/arhell22?text="+encodeURIComponent(`Привіт! Цікавить ${PN[pk]}, сторінок: ${p.pg+g}. Калькулятор показав $${s}.`)};
 $("#cf").addEventListener("change",calc);calc();
 /* header + hero tilt */
 const hd=$("#hd");const sc=()=>hd.classList.toggle("s",scrollY>40);addEventListener("scroll",sc,{passive:true});sc();
